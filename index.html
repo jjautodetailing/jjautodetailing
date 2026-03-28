@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="J&J Auto Detailing offers premium blue-themed auto detailing with an interactive booking experience."
+    />
+    <title>J&amp;J Auto Detailing</title>
+    <link rel="icon" type="image/png" href="./assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <a class="brand-home" href="#home" aria-label="J&J Auto Detailing home">
+        <img src="./assets/logo.png" alt="J&J Auto Detailing logo" />
+        </a>
+        <div class="brand-copy">
+          <a class="brand-title" href="#home">J&amp;J Auto Detailing</a>
+          <a
+            class="brand-social"
+            href="https://www.instagram.com/jjautodetailing.co/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Visit J&J Auto Detailing on Instagram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9A4.5 4.5 0 0 1 16.5 21h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm0 1.5A3 3 0 0 0 4.5 7.5v9a3 3 0 0 0 3 3h9a3 3 0 0 0 3-3v-9a3 3 0 0 0-3-3h-9Zm9.75 1.125a1.125 1.125 0 1 1 0 2.25 1.125 1.125 0 0 1 0-2.25ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a class="brand-phone" href="tel:+16693095574">(669) 309-5574</a>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#book">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-beam"></div>
+
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text">Luxury Detailing Experience</span>
+          </div>
+
+          <div class="hero-logo-shell">
+            <img class="hero-logo" src="./assets/logo.png" alt="J&J Auto Detailing logo mark" />
+          </div>
+
+          <h1 class="hero-title">
+            <span>J&amp;J Auto</span><br />
+            <em>Detailing</em>
+          </h1>
+
+          <p class="hero-sub">
+            Premium detailing with a clean, minimal booking flow. Built for owners who want their
+            vehicle to look sharper, feel cleaner, and carry a luxury finish.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#book" class="hero-cta">
+              <span>Book a Detail</span>
+              <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-width="1.2"
+                />
+              </svg>
+            </a>
+            <a href="#services" class="hero-link">View Packages</a>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <div class="scroll-line"></div>
+          <span>Scroll</span>
+        </div>
+      </section>
+
+      <section class="services-strip" id="services">
+        <div class="strip-inner" id="strip"></div>
+      </section>
+
+      <section class="reference-row" aria-label="J&J Auto Detailing showcase">
+        <figure class="reference-card">
+          <img src="./assets/reference-1.jpeg" alt="Detailed Audi interior" />
+        </figure>
+        <figure class="reference-card">
+          <img src="./assets/reference-2.jpeg" alt="Detailed gray sports car exterior" />
+        </figure>
+        <figure class="reference-card">
+          <img src="./assets/reference-3.jpeg" alt="Detailed luxury wheel close-up" />
+        </figure>
+      </section>
+
+      <section class="info-section">
+        <div class="section-head">
+          <div>
+            <p class="section-num">01</p>
+            <p class="section-label">Why Us</p>
+            <h2 class="section-title">
+              Renew your car.<br />
+              <em class="section-glow">ELEVATE WITH OUR SERVICES.</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Convenience</h3>
+            <p>
+              Enjoy ultimate convenience as we come to you, whether at home, work, or anywhere else,
+              so you save time and effort while we handle the detailing.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Personalized Experience</h3>
+            <p>
+              Your vehicle gets the attention it deserves with services tailored to your specific
+              needs, delivering thorough, professional results every time.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Easy Scheduling</h3>
+            <p>
+              Our online booking is built around your routine, making it easy to choose a time that
+              fits your day while we come directly to you.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Quality Service</h3>
+            <p>
+              We use premium products and proven techniques to protect and enhance your vehicle, with
+              hands-on owner-led care throughout the process.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>No Waiting Around</h3>
+            <p>
+              Skip the lines and lost time. We handle your detailing while you keep moving through
+              your day with no interruptions.
+            </p>
+          </article>
+          <article class="info-card info-card-highlight">
+            <h3>Designed Around You</h3>
+            <p>
+              Luxury service should feel simple. From scheduling to the final finish, every step is
+              meant to feel smooth, personal, and worth it.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="book-section" id="book">
+        <div class="section-head">
+          <div>
+            <p class="section-num">02</p>
+            <p class="section-label">Reservations</p>
+            <h2 class="section-title">
+              Schedule your<br />
+              <em class="section-glow">DETAIL SESSION</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="service-cards">
+          <button
+            class="svc-card selected"
+            type="button"
+            data-name="Exterior"
+            data-price="40"
+            data-service="exterior"
+          >
+            <span class="svc-check">
+              <svg viewBox="0 0 10 8" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1 4l3 3 5-6"
+                  fill="none"
+                  stroke="white"
+                  stroke-linecap="round"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+            <span class="svc-name">Exterior</span>
+            <span class="svc-desc">Exterior detail package. Add <strong>$5</strong> for SUVs.</span>
+            <span class="svc-price">$40 <small>/ service</small></span>
+          </button>
+
+          <button
+            class="svc-card"
+            type="button"
+            data-name="Interior"
+            data-price="50"
+            data-service="interior"
+          >
+            <span class="svc-check">
+              <svg viewBox="0 0 10 8" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1 4l3 3 5-6"
+                  fill="none"
+                  stroke="white"
+                  stroke-linecap="round"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+            <span class="svc-name">Interior</span>
+            <span class="svc-desc">Interior detail package. Add <strong>$10</strong> for SUVs.</span>
+            <span class="svc-price">$50 <small>/ service</small></span>
+          </button>
+
+          <button
+            class="svc-card"
+            type="button"
+            data-name="Protector Wax"
+            data-price="10"
+            data-service="wax"
+          >
+            <span class="svc-check">
+              <svg viewBox="0 0 10 8" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1 4l3 3 5-6"
+                  fill="none"
+                  stroke="white"
+                  stroke-linecap="round"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+            <span class="svc-name">Protector Wax</span>
+            <span class="svc-desc">Protective wax finish upgrade for extra shine and short-term protection.</span>
+            <span class="svc-price">$10 <small>/ add-on service</small></span>
+          </button>
+        </div>
+
+        <div class="form-panel">
+          <div class="form-panel-head">Client &amp; Vehicle Details</div>
+
+          <form class="form-grid" id="bookingForm">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Joseph" />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Bui" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" placeholder="+1 (000) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="vehicle">Vehicle Make &amp; Model</label>
+              <input type="text" id="vehicle" placeholder="Tesla Model 3" />
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" />
+            </div>
+            <div class="form-group full">
+              <label>Vehicle Type</label>
+              <button class="vehicle-toggle" id="suvToggle" type="button" aria-pressed="false">
+                <span class="vehicle-toggle-indicator"></span>
+                <span>SUV Pricing</span>
+                <small>Adds $5 to Exterior and $10 to Interior when selected</small>
+              </button>
+              <button class="vehicle-toggle" id="truckToggle" type="button" aria-pressed="false">
+                <span class="vehicle-toggle-indicator"></span>
+                <span>Truck Pricing</span>
+                <small>Adds $15 to Exterior and $20 to Interior when selected</small>
+              </button>
+            </div>
+            <div class="form-group full">
+              <label for="notes">Special Notes</label>
+              <textarea
+                id="notes"
+                rows="3"
+                placeholder="Paint condition, interior concerns, or special requests."
+              ></textarea>
+            </div>
+          </form>
+
+          <div class="addons">
+            <p class="addons-label">Optional Add-Ons</p>
+            <div class="addons-grid">
+              <button class="addon-chip" type="button" data-price="20">Clay Bar <span class="addon-price">+$20</span></button>
+              <button class="addon-chip" type="button" data-price="15">Seat Extraction <span class="addon-price">+$15</span></button>
+              <button class="addon-chip" type="button" data-price="10">Pet Hair <span class="addon-price">+$10</span></button>
+              <button class="addon-chip" type="button" data-price="40">Headlight Restoration <span class="addon-price">+$40</span></button>
+              <button class="addon-chip" type="button" data-price="15">Heavily Soiled <span class="addon-price">+$15</span></button>
+            </div>
+          </div>
+
+          <div class="booking-foot" id="contact">
+            <div class="total-block">
+              <span class="total-label">Estimated Total</span>
+              <span class="total-amount" id="total">$40</span>
+              <span class="total-note" id="total-note">Exterior Detail</span>
+              <div class="price-breakdown" id="priceBreakdown"></div>
+            </div>
+
+            <div class="booking-actions">
+              <a class="contact-link" href="mailto:jjautodetailing.co@gmail.com">jjautodetailing.co@gmail.com</a>
+              <button class="submit-btn" id="submitBooking" type="button">
+                <span>Continue Booking</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="modal" aria-hidden="true">
+      <div class="modal">
+        <div class="modal-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
+          </svg>
+        </div>
+        <h3 class="modal-title">
+          Booked,<br />
+          <em class="modal-title-glow">Beautifully.</em>
+        </h3>
+        <p class="modal-ref">Ref: <strong id="conf-num">JJ-000000</strong></p>
+        <p class="modal-text">
+          We will take care of you from here. Your booking details are ready, and once you pick your
+          time in Calendly, you and J&amp;J Auto Detailing will both receive confirmation. Then
+          that is done.
+        </p>
+        <button class="modal-close" id="closeModal" type="button">Close</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="foot-logo">J&amp;J <span>Auto Detailing</span></div>
+      <p class="foot-copy"><span id="year"></span> Luxury minimal detailing experience.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
